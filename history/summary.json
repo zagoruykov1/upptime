@@ -4,17 +4,17 @@
     "url": "https://xn----7sbblh9beecscegov.xn--p1ai",
     "icon": "https://icons.duckduckgo.com/ip3/xn----7sbblh9beecscegov.xn--p1ai.ico",
     "slug": "gurman",
-    "status": "down",
+    "status": "up",
     "uptime": "95.91%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "93.50%",
     "uptimeYear": "95.91%",
-    "time": 1018,
-    "timeDay": 0,
-    "timeWeek": 1171,
+    "time": 1019,
+    "timeDay": 1071,
+    "timeWeek": 1157,
     "timeMonth": 1057,
-    "timeYear": 1018,
+    "timeYear": 1019,
     "dailyMinutesDown": {
       "2026-10-30": 30,
       "2026-11-04": 92,
@@ -26,7 +26,8 @@
       "2026-11-18": 281,
       "2026-11-20": 522,
       "2026-11-21": 326,
-      "2026-11-22": 753
+      "2026-11-22": 753,
+      "2026-12-01": 0
     }
   }
 ]
