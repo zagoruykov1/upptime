@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/xn----7sbblh9beecscegov.xn--p1ai.ico",
     "slug": "gurman",
     "status": "up",
-    "uptime": "95.91%",
-    "uptimeDay": "99.98%",
+    "uptime": "95.93%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "93.50%",
-    "uptimeYear": "95.91%",
+    "uptimeYear": "95.93%",
     "time": 1019,
     "timeDay": 1071,
     "timeWeek": 1157,
@@ -26,8 +26,7 @@
       "2026-11-18": 281,
       "2026-11-20": 522,
       "2026-11-21": 326,
-      "2026-11-22": 753,
-      "2026-12-01": 0
+      "2026-11-22": 753
     }
   }
 ]
